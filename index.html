@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Encuesta – Percepciones y Creencias Alimentarias sobre Epilepsia</title>
+
+<style>
+    body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background-color: #f5f5f5; color: #333; }
+    header { background-color: #003366; color: white; padding: 20px; text-align: center; border-bottom: 5px solid #990000; }
+    h1 { font-size: 22px; margin: 0; font-weight: 600; }
+    h2 { font-size: 18px; margin-bottom: 10px; font-weight: 600; color: #003366; }
+    .container { width: 92%; max-width: 850px; background: white; margin: 25px auto; padding: 25px 35px; border-radius: 8px; box-shadow: 0 0 8px rgba(0,0,0,0.15); }
+    label { font-weight: 600; margin-top: 15px; display: block; }
+    .question { margin-bottom: 18px; }
+    textarea, select, input[type="text"], input[type="number"] { width: 100%; padding: 10px; margin-top: 6px; border: 1px solid #ccc; border-radius: 5px; }
+    .checkbox-group { padding-left: 15px; }
+    .checkbox-group label { font-weight: normal; display: block; margin-bottom: 4px; }
+    button { background-color: #003366; border: none; padding: 12px 22px; color: white; border-radius: 5px; cursor: pointer; margin-top: 20px; font-size: 15px; }
+    button:hover { background-color: #001f4d; }
+    footer { text-align: center; margin-top: 30px; padding: 20px; font-size: 12px; color: #777; }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>ENCUESTA – INSTITUTO NACIONAL DE CIENCIAS NEUROLÓGICAS</h1>
+    <h1>Percepciones y Creencias Alimentarias Relacionadas a la Epilepsia</h1>
+</header>
+
+<div class="container">
+
+    <h2>Datos generales</h2>
+
+    <div class="question">
+        <label>Ciclo académico (I – XIV):</label>
+        <input id="ciclo" type="number" min="1" max="14" placeholder="Ingrese el ciclo">
+    </div>
+
+    <div class="question">
+        <label>Edad:</label>
+        <input id="edad" type="number" min="15" max="80" placeholder="Ingrese su edad">
+    </div>
+
+    <div class="question">
+        <label>Sexo:</label>
+        <select id="sexo">
+            <option value="">Seleccione</option>
+            <option>Femenino</option>
+            <option>Masculino</option>
+            <option>Prefiero no decirlo</option>
+        </select>
+    </div>
+
+    <hr>
+
+    <h2>Sección 1: Conocimientos y percepciones</h2>
+
+    <div class="question">
+        <label>1. ¿Considera que ciertos alimentos pueden desencadenar convulsiones?</label>
+        <select id="p1">
+            <option value="">Seleccione</option>
+            <option>Sí</option>
+            <option>No</option>
+            <option>No estoy seguro(a)</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label>2. ¿Algún docente o servicio de salud le ha hablado sobre alimentos a evitar?</label>
+        <select id="p2">
+            <option value="">Seleccione</option>
+            <option>Sí</option>
+            <option>No</option>
+        </select>
+    </div>
+
+    <hr>
+
+    <h2>Sección 2: Lista completa</h2>
+
+    <div class="checkbox-group">
+        <label><input type="checkbox" value="Guaba"> Guaba</label>
+        <label><input type="checkbox" value="Palta"> Palta</label>
+        <label><input type="checkbox" value="Melón"> Melón</label>
+        <label><input type="checkbox" value="Durazno"> Durazno</label>
+        <label><input type="checkbox" value="Tuna"> Tuna</label>
+        <label><input type="checkbox" value="Guanábana"> Guanábana</label>
+        <label><input type="checkbox" value="Queso"> Queso</label>
+        <label><input type="checkbox" value="Hot dog"> Hot dog</label>
+        <label><input type="checkbox" value="Pato"> Pato</label>
+        <label><input type="checkbox" value="Pavo"> Pavo</label>
+        <label><input type="checkbox" value="Pavita"> Pavita</label>
+        <label><input type="checkbox" value="Lisa"> Lisa</label>
+        <label><input type="checkbox" value="Caballa"> Caballa</label>
+        <label><input type="checkbox" value="Comida de ayer"> Comida de ayer</label>
+        <label><input type="checkbox" value="Café"> Café</label>
+        <label><input type="checkbox" value="Gaseosa negra"> Gaseosa negra</label>
+        <label><input type="checkbox" value="Gaseosa de color"> Gaseosa de color</label>
+        <label><input type="checkbox" value="Cerveza"> Cerveza</label>
+        <label><input type="checkbox" value="Chicha"> Chicha</label>
+        <label><input type="checkbox" value="Clarito"> Clarito</label>
+        <label><input type="checkbox" value="Vino"> Vino</label>
+        <label><input type="checkbox" value="Hielo"> Hielo o bebidas heladas</label>
+    </div>
+
+    <hr>
+
+    <h2>Sección 3: Opiniones</h2>
+
+    <div class="question">
+        <label>3. ¿Cree que estas restricciones tienen evidencia científica?</label>
+        <select id="evidencia">
+            <option value="">Seleccione</option>
+            <option>Sí</option>
+            <option>No</option>
+            <option>Algunas sí y otras no</option>
+            <option>No lo sé</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label>4. Explique brevemente su respuesta:</label>
+        <textarea id="opinion" rows="4" placeholder="Escriba su opinión"></textarea>
+    </div>
+
+    <div class="question">
+        <label>5. ¿Desea agregar otra creencia o alimento no mencionado?</label>
+        <textarea id="extra" rows="3"></textarea>
+    </div>
+
+    <button id="enviar">Enviar encuesta</button>
+
+</div>
+
+<footer>
+    Instituto Nacional de Ciencias Neurológicas – Lima, Perú<br>
+    Encuesta para fines académicos.
+</footer>
+
+<!-- AQUÍ DEBE IR EL SCRIPT (ANTES DE </body>) -->
+<script>
+document.getElementById("enviar").addEventListener("click", function() {
+
+    const data = {
+        ciclo: document.getElementById("ciclo").value,
+        edad: document.getElementById("edad").value,
+        sexo: document.getElementById("sexo").value,
+        p1: document.getElementById("p1").value,
+        p2: document.getElementById("p2").value,
+        alimentos: Array.from(document.querySelectorAll(".checkbox-group input:checked")).map(i => i.value),
+        evidencia: document.getElementById("evidencia").value,
+        opinion: document.getElementById("opinion").value,
+        extra: document.getElementById("extra").value
+    };
+
+    fetch("https://script.google.com/macros/s/AKfycbzfD9zckPYf0ySNRUh2mTvQy3c23jPxmFoPZmPylMvLRFKIkK1NYFnB5F1y5o9xeutwsw/exec", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+    });
+
+    alert("Encuesta enviada exitosamente");
+});
+</script>
+
+</body>
+</html>
